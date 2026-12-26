@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "signal-intelligence": {
+      "url": "https://signal-api-hub.vercel.app/api/mcp"
+    }
+  }
+}
