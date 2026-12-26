@@ -3,6 +3,7 @@
 Ultra-fast (`<1s`), zero-browser JSON intelligence APIs built for **autonomous AI agents (x402 v2 & MCP)**, crypto researchers, B2B sales pipelines, and quantitative analysts.
 
 - **Live API Hub:** https://signal-api-hub.vercel.app
+- **Telegram Alpha Radar Bot (No-Code · Telegram Stars):** https://t.me/SignalAlphaRadarBot
 - **Remote MCP Endpoint (`10` tools):** `https://signal-api-hub.vercel.app/api/mcp`
 - **Live x402scan Listing (`10/10` verified):** https://www.x402scan.com/server/62562078-cc12-4ad8-8b95-418940259ea8
 - **Discovery Files:** [llms.txt](https://signal-api-hub.vercel.app/llms.txt) · [agent.json](https://signal-api-hub.vercel.app/.well-known/agent.json) · [openapi.json](https://signal-api-hub.vercel.app/openapi.json)
