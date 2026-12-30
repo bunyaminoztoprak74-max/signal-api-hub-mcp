@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bunyaminoztoprak74-max/signal-intelligence-hub",
+  "title": "Signal Intelligence Hub",
+  "description": "10 live Web3, Hyperliquid funding, Polymarket, SEC EDGAR, CISA CVE & SEO audit MCP tools.",
+  "repository": {
+    "url": "https://github.com/bunyaminoztoprak74-max/signal-api-hub-mcp",
+    "source": "github"
+  },
+  "version": "2.2.0",
+  "websiteUrl": "https://signal-api-hub.vercel.app",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://signal-api-hub.vercel.app/api/mcp"
+    }
+  ]
+}
