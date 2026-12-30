@@ -7,8 +7,15 @@
     "url": "https://github.com/bunyaminoztoprak74-max/signal-api-hub-mcp",
     "source": "github"
   },
-  "version": "2.2.0",
+  "version": "2.2.1",
   "websiteUrl": "https://signal-api-hub.vercel.app",
+  "icons": [
+    {
+      "src": "https://signal-api-hub.vercel.app/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["128x128"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
