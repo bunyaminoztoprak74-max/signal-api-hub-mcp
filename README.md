@@ -1,10 +1,20 @@
 # Signal Intelligence 10-in-1 API Hub (x402 v2 + Remote MCP)
 
-Ultra-fast (`<1s`), zero-browser JSON intelligence APIs built for **autonomous AI agents (x402 v2 & MCP)**, crypto researchers, B2B sales pipelines, and quantitative analysts.
+[![Signal Intelligence Hub MCP connector](https://glama.ai/mcp/connectors/app.vercel.signal-api-hub/signal-intelligence-hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.signal-api-hub/signal-intelligence-hub)
 
-- **Live API Hub:** https://signal-api-hub.vercel.app
-- **Telegram Alpha Radar Bot (No-Code · Telegram Stars):** https://t.me/SignalAlphaRadarBot
-- **Remote MCP Endpoint (`10` tools):** `https://signal-api-hub.vercel.app/api/mcp`
+Ultra-fast (`<1s`), zero-browser JSON intelligence APIs built for **Claude Code, Cursor, Codex & autonomous AI agents (x402 v2 & Remote MCP)**.
+
+### Try Free in 1 Second (No Wallet · No API Key)
+```bash
+curl -s https://signal-api-hub.vercel.app/api/demo
+```
+Or click **⚡ Try Live Demo** in your browser at **https://signal-api-hub.vercel.app**
+
+### Ready-to-Use Kits & No-Code Channels
+- **Agensi Agent Skill Store (7 Live Skills · starting at `$5`, incl. GEO / AI Search Optimizer):** https://www.agensi.io/creators/bztoprak
+- **Complete 5-Skill Pro Bundle (`$29` — Save 43%):** https://www.agensi.io/bundles/complete-intelligence-audit-bundle
+- **Telegram Alpha Radar Bot (3 Free Queries/Day · Telegram Stars):** https://t.me/SignalAlphaRadarBot
+- **Glama-Verified Remote MCP (`10` tools):** `https://signal-api-hub.vercel.app/api/mcp` ([Glama Listing](https://glama.ai/mcp/connectors/app.vercel.signal-api-hub/signal-intelligence-hub))
 - **Live x402scan Listing (`10/10` verified):** https://www.x402scan.com/server/62562078-cc12-4ad8-8b95-418940259ea8
 - **Discovery Files:** [llms.txt](https://signal-api-hub.vercel.app/llms.txt) · [agent.json](https://signal-api-hub.vercel.app/.well-known/agent.json) · [openapi.json](https://signal-api-hub.vercel.app/openapi.json)
 
